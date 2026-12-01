@@ -7,7 +7,7 @@ nav_order: 3
 ---
 
 <font size="5"><b>Journal Articles</b></font><br>
-(accepted) <b>Knick, Emily</b>. Future shifting with present marking in Khalkha Mongolian. <i>Semantics of Natural Languages</i>. [\[manuscript\]](/assets/pdf/Future-shifting-with-present-marking-in-Khalkha-Mongolian.pdf)
+(2026) <b>Knick, Emily</b>. Future shifting with present marking in Khalkha Mongolian. <i>Semantics of Natural Languages</i>, <i>1</i>(1). [doi](https://doi.org/10.16995/snl.30511). [\[paper\]](/assets/pdf/Future-shifting-with-present-marking-in-Khalkha-Mongolian.pdf)
 
 <font size="5"><b>Conference Proceedings</b></font><br>
 (forthcoming) <b>Knick, Emily</b>. Narrative tense in Khalkha Mongolian. <i>Proceedings of Semantics and Linguistic Theory 36</i>.
